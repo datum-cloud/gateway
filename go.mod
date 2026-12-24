@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.0.10
-	golang.org/x/crypto/x509roots/fallback v0.0.0-20261216131220-24b868333c62
+	golang.org/x/crypto/x509roots/fallback v0.0.0-20261222204925-9fdfd382df7f
 	k8s.io/apimachinery v0.37.4
 	k8s.io/apiserver v0.37.4
 	k8s.io/component-base v0.37.4
